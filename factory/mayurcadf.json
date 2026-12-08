@@ -1,0 +1,16 @@
+{
+	"name": "mayurcadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ef4d7a9c-de37-41b9-beae-5ffcef5d12d1",
+		"tenantId": "dca3f212-c94c-49c2-83ee-08e552e8f4d3"
+	}
+}
